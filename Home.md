@@ -7,7 +7,7 @@ Here is the syntax for table creation:
 | row2 |
 | row3 |
 
-https://github.com/AdyashaSingh/Writing-samples/blob/main/bird.png
+![image](https://github.com/AdyashaSingh/Writing-samples/blob/main/bird.png)
 
 ## Heading 2
 ### Heading 3
