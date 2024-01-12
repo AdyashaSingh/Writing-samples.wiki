@@ -9,6 +9,9 @@ Here is the syntax for table creation:
 
 ![image](https://github.com/AdyashaSingh/Writing-samples/blob/main/bird.png)
 
+[virusinstalled23@gmail.com](mailto:virusinstalled23@gmail.com)
+[Click to Connect](mailto:virusinstalled23@gmail.com)
+
 ## Heading 2
 ### Heading 3
 #### Heading 4
